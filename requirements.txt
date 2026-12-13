@@ -1,0 +1,7 @@
+discord.py[voice]==2.7.1
+davey==0.1.6
+vkpymusic==4.0.2
+imageio-ffmpeg
+requests
+python-dotenv
+edge-tts

@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: klop-discord
+    runtime: docker
+    plan: free
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: VK_TOKEN
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GUILD_ID
+        sync: false
